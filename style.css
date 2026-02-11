@@ -1,0 +1,42 @@
+.card{
+    width: 235px;
+    height: auto;
+    border-color: yellowgreen;
+    background-color: hsl(0, 0%, 100%);
+    overflow: hidden;
+    text-align: center;
+
+}
+
+p {
+  font-weight: 400;
+  font-size: 15px;
+}
+h3{
+    font-weight: 700;
+
+}
+
+img{
+    width: 100%;
+    border-radius: 10px;
+}
+body {
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(212, 45%, 89%);
+
+}
+.boxer {
+    margin: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+    padding: 10px;
+
+}
